@@ -24,6 +24,10 @@ npm install @frankfmy/typed-document-runtime@0.1.2
 Source builds and the older, immutable **v0.1.1** GitHub archive documented below
 remain alternatives. The archive is a different version from npm 0.1.2.
 
+[Run a program](#run-a-program) · [Public subpaths](#public-subpaths) · [Runtime limits](#runtime-support-and-limits)
+
+![One typed document can be validated, executed with declared effects, then replayed against a transcript.](assets/replay.png)
+
 ## Build from source
 
 Use Node **24.20.0** and Bun **1.4.2**. From this source checkout:
@@ -159,7 +163,7 @@ for wire contracts, canonical ordering, effect handling and resource bounds.
 ## Runtime support and limits
 
 Local qualification targets Node 24.20.0, Bun 1.4.2 and Chromium 153.0.8010.12
-through Vite 8.3.5 and Playwright 1.63.0 on Linux x64. TypeScript 7.0.2 checks
+through Vite 8.3.7 and Playwright 1.63.0 on Linux x64. TypeScript 7.0.2 checks
 both NodeNext and browser bundler consumers. Other versions and browsers have
 not been qualified. Browser execution needs modern ES2023 APIs and Web Crypto
 in a secure context (HTTPS or localhost).
